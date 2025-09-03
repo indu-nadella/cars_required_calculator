@@ -1,0 +1,85 @@
+
+body{
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(135deg,#74ebd5,#ACB6E5); 
+}
+.main{
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 26%;
+}
+.main:hover{
+width: 26%;
+}
+input{
+    width:50% ;
+    font-size: 20px;
+    border-radius: 5px;
+}
+#cars img{
+    width: 100px;
+    margin: 5px;
+}
+button{
+    background-color: rgb(96, 159, 1);
+    font-size: 21px;
+    border: none;
+    border-radius: 5px;
+}
+#btn2{
+    background-color: rgb(117, 117, 246);
+}
+button:hover{
+    cursor: pointer;
+}
+p{
+    font-size: 25px;
+}
+@media (min-width:319px) and (max-width:425px) {
+    *{
+        overflow-x: hidden;
+    }
+    .main{
+        width: 100%;
+    }
+    .main:hover{
+        width: 100%;
+    }
+}
+@media (min-width:424px) and (max-width:768px) {
+    *{
+        overflow-x: hidden;
+    }
+    .main{
+        width: 90%;
+    }
+    .main:hover{
+        width: 90%;
+    }
+}
+@media (min-width:767px) and (max-width:1024px) {
+    *{
+        overflow-x: hidden;
+    }
+    .main{
+        width: 85%;
+    }
+    .main:hover{
+        width: 85%;
+    }
+}
+@media (min-width:1023px){
+    *{
+        overflow-x: hidden;
+    }
+    .main{
+        width: 30%;
+    }
+    .main:hover{
+        width: 30%;
+    }
+}
